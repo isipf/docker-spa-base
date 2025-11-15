@@ -48,3 +48,9 @@ docker run --name my_app -d \
 
 # Last push
 23/09/2025 13h33
+
+## compilation/build docker 
+
+```
+docker build --platform=linux/amd64 -f Dockerfile -t isipf/spa-base .
+```

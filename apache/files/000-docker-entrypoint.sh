@@ -63,6 +63,10 @@ EOF
 
     <Directory "/var/www/html">
         AllowOverride None
+        # disable MultiViews to prevent problems serving files like Inter-italic.var.(hash).woff2
+        Options -MultiViews
+
+        IncludeOptional /opt/apache-config/*.dirconf
 
         <IfModule mod_rewrite.c>
             RewriteEngine On

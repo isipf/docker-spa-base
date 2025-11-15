@@ -49,7 +49,10 @@ if [ -n "$variables" ]; then
             envsubst "$variables" <"${filename}.tpl" >"${dir_path}/${filename}.final"
             rm "${filename}.tpl"
             cp "${file}" "/tmp/${filename}.original"
+            cp "${file}" "${filename}.original"
             chown $owner:$group "${dir_path}/${filename}.final"
+            chown $owner:$group "${filename}.original"
+            echo "${filename} replaced but original kept with .original ext."
             mv "${dir_path}/${filename}.final" "${dir_path}/${filename}"
             echo "${filename} replaced."
         done
