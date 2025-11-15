@@ -1,14 +1,17 @@
 # docker-spa-base
 
+Note : version modifiée du projet [Github govpf/docker-spa-base](https://github.com/govpf/docker-spa-base)
 Image de base pour les Single Page Applications via Apache/NGINX.
 
-Fonctionallités:
+### Fonctionallités:
 
 - Configuration serveur web pour SPA: réécriture d'url pour rediriger vers `index.html`
 - Configuration des upstreams via variables d'environnement
 - Possibilité d'ajouter des fichiers de configuration `*.conf` dans `/opt/apache-config/`
+- Possibilité d'ajouter des fichiers de configuration `*.dirconf` dans `/opt/apache-config/` pour des regles spécifique dans **/var/www/html**
 - Auto discovery des secrets dans  `/run/secrets`  et accessibles via variables d'environnement: préfix configurable via variable d'environnement  `app_name`
 - Auto remplacement des variables d'environnement (préfixé de `CONFIG_`) dans les fichiers `main*.js`
+- Auto remplacement des variables d'environnement (préfixé de `CONFIG_`) dans les fichiers `/opt/apache-config/*`
 
 # Getting started
 
